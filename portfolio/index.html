@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gilmar | Desenvolvedor Front-End</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="topo">
+        <a href="#inicio" class="logo">Gilmar<span>.</span></a>
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="tela inicio" id="inicio">
+            <div class="hero">
+                <div class="hero-texto">
+                    <p class="mini-titulo">DESENVOLVEDOR FRONT-END</p>
+                    <h1>Olá, eu sou<br><strong>Gilmar.</strong></h1>
+                    <p class="descricao">
+                        Gosto de transformar ideias em páginas simples, bonitas e funcionais.
+                    </p>
+                    <div class="botoes">
+                        <a href="#projetos" class="botao">Ver projetos</a>
+                        <a href="#contato" class="botao claro">Falar comigo</a>
+                    </div>
+                </div>
+
+                <div class="hero-card">
+                    <div class="janela-topo">
+                        <span></span><span></span><span></span>
+                    </div>
+                    <div class="codigo">
+                        <p><b>&lt;h1&gt;</b></p>
+                        <p class="recuo">Meu portfólio</p>
+                        <p><b>&lt;/h1&gt;</b></p>
+                        <br>
+                        <p><b>const</b> projeto = <em>"ideia"</em>;</p>
+                        <p>projeto.<strong>criar</strong>();</p>
+                    </div>
+                </div>
+            </div>
+            <a href="#sobre" class="rolar">↓ role para continuar</a>
+        </section>
+
+        <section class="tela sobre" id="sobre">
+            <div class="conteudo">
+                <div class="cabecalho">
+                    <p class="mini-titulo">01 — SOBRE</p>
+                    <h2>Um pouco sobre mim</h2>
+                </div>
+
+                <div class="sobre-grid">
+                    <div>
+                        <p>
+                            Sou estudante e desenvolvedor Front-End. Tenho interesse em
+                            tecnologia, criação de sites e interfaces que sejam fáceis de usar.
+                        </p>
+                        <p>
+                            Nos meus projetos, procuro aprender na prática e melhorar aos poucos,
+                            sempre buscando deixar o resultado mais organizado e agradável.
+                        </p>
+                    </div>
+
+                    <div class="habilidades">
+                        <div><span>HTML</span><small>Estrutura</small></div>
+                        <div><span>CSS</span><small>Estilo</small></div>
+                        <div><span>JavaScript</span><small>Interação</small></div>
+                        <div><span>Figma</span><small>Design</small></div>
+                        <div><span>GitHub</span><small>Projetos</small></div>
+                        <div><span>API</span><small>Integração</small></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tela projetos" id="projetos">
+            <div class="conteudo">
+                <div class="cabecalho linha">
+                    <div>
+                        <p class="mini-titulo">02 — PROJETOS</p>
+                        <h2>O que já fiz</h2>
+                    </div>
+                    <p class="texto-cabecalho">Projetos feitos durante meus estudos e práticas.</p>
+                </div>
+
+                <div class="projetos-grid">
+                    <article class="projeto grande">
+                        <div class="imagem piano">
+                            <div class="teclas">
+                                <img src="imagens/" alt="">
+                            </div>
+                        </div>
+                        <div class="projeto-texto">
+                            <span>01</span>
+                            <h3>Piano Keyframe</h3>
+                            <p>Piano funcional criado com HTML, CSS e JavaScript.</p>
+                        </div>
+                    </article>
+
+                    <article class="projeto">
+                        <img src="imagens/cartao-digital.jpeg" alt="Cartão Digital da Escola do Futuro">
+                        <div class="projeto-texto">
+                            <span>02</span>
+                            <h3>Cartão Digital</h3>
+                            <p>Uma página com informações, links e QR Code.</p>
+                        </div>
+                    </article>
+
+                    <article class="projeto">
+                        <img src="imagens/hospital-abandonado.jpeg" alt="Jogo Hospital Abandonado">
+                        <div class="projeto-texto">
+                            <span>03</span>
+                            <h3>Hospital Abandonado</h3>
+                            <p>Jogo de terror feito no HTML, CSS e JS .Experiência interativa com uma proposta de suspense.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="tela processo">
+            <div class="conteudo processo-grid">
+                <div class="cabecalho">
+                    <p class="mini-titulo">03 — COMO TRABALHO</p>
+                    <h2>Da ideia ao projeto</h2>
+                </div>
+
+                <div class="passos">
+                    <div><b>01</b><h3>Ideia</h3><p>Entendo o que precisa ser feito.</p></div>
+                    <div><b>02</b><h3>Criação</h3><p>Organizo a página e penso no visual.</p></div>
+                    <div><b>03</b><h3>Código</h3><p>Transformo a ideia em algo funcional.</p></div>
+                    <div><b>04</b><h3>Ajustes</h3><p>Testo e melhoro os detalhes.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="tela contato" id="contato">
+            <div class="contato-box">
+                <p class="mini-titulo">04 — CONTATO</p>
+                <h2>Tem uma ideia?</h2>
+                <p>Vamos conversar sobre ela.</p>
+                <a class="botao" href="https://github.com/GilmarEFG" target="_blank">GitHub</a>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Gilmar · Desenvolvedor Front-End</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <!-- CSS da biblioteca AOS e depois o nosso CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="menu" id="menu">
+        <strong>Rota Livre</strong>
+        <nav>
+            <a href="#destinos">Destinos</a>
+            <a href="#video">Vídeo</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <video src="videos/cataratas do iguaçú.mp4"></video>
+        <h1>Descubra lugares do Brasil</h1>
+        <p>Roteiro para viagens</p>
+        <a href="#destinos" class="botao">Ver Destinos</a>
+    </section>
+
+    <section class="secao" id="destinos">
+        <h2 data-aos="fade-up">Destinos em Destaque</h2>
+        <div class="destinos">
+            <article class="destino" data-aos="fade-up">
+                <img src="imagens/lençóis maranhenses.jpg" alt="">
+                <h3>Lençóis Maranhenses</h3>
+                <p>A partit de R$ 10.900,00</p>
+            </article> 
+        </div>     
+    </section>
+
+      <!-- Vídeo com controles -->
+  <section class="secao" id="video">
+    <h2 data-aos="fade-up">Sinta o destino antes de embarcar</h2>
+    <video src="videos/gramado.mp4" poster="imagens/video-capa.jpg"
+           controls data-aos="zoom-in"></video>
+  </section>
+
+     <!-- Cadastro de e-mail -->
+  <section class="contato" id="contato">
+    <h2 data-aos="fade-up">Receba ofertas de viagem</h2>
+    <input type="text" id="email" placeholder="Digite seu e-mail">
+    <button class="botao" id="enviar">Quero receber</button>
+    <p id="mensagem"></p>
+  </section>
+ 
+  <footer><p>&copy; 2026 Rota Livre</p></footer>
+
+      <!-- JS do AOS primeiro, depois o nosso script -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="script.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
